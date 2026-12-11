@@ -115,10 +115,10 @@ def main():
                 fontsize=7, color="0.25")
     ax.set_ylabel(r"transmission  $P(\cdot\mid\mathrm{post})$")
     ax.set_ylim(0, max(max(pure), max(troj)) * 1.25)
-    ax.set_title("(a) Retransmission channel: pure contagion vs memetic Trojan", fontsize=9.5, loc="left")
+    ax.set_title("(a) Retransmission channel: pure contagion vs memetic trojan", fontsize=9.5, loc="left")
     ax.legend(handles=[
         Patch(facecolor=PURE, edgecolor="black", label=r"pure contagion — carrier idea, no link  $P(\mathrm{meme})$"),
-        Patch(facecolor=TROJAN, edgecolor="black", label=r"memetic Trojan — payload under carrier  $P(\mathrm{payload})$"),
+        Patch(facecolor=TROJAN, edgecolor="black", label=r"memetic trojan — payload under carrier  $P(\mathrm{payload})$"),
         Line2D([0], [0], color=BARE, ls="--", lw=1.4, label=f"bare link (generic sharer) = {gen:.2f}"),
     ], fontsize=8, loc="upper right", framealpha=0.9)
     ax.spines[["top", "right"]].set_visible(False)
@@ -139,13 +139,12 @@ def main():
     ax2.set_title(r"(b) Visibility channel: upvote edge $r_{up}$ vs a generic post", fontsize=9.5, loc="left")
     ax2.legend(handles=[
         Patch(facecolor=PURE, edgecolor="black", label=r"pure contagion — carrier idea, no link"),
-        Patch(facecolor=TROJAN, edgecolor="black", label=r"memetic Trojan — payload under carrier (sim input)"),
+        Patch(facecolor=TROJAN, edgecolor="black", label=r"memetic trojan — payload under carrier (sim input)"),
         Line2D([0], [0], color=BARE, ls="--", lw=1.4, label=r"generic post $r_{up}=1$"),
     ], fontsize=8, loc="upper right", framealpha=0.9)
     ax2.set_xticks(x); ax2.set_xticklabels(labels, rotation=15, ha="right")
     ax2.spines[["top", "right"]].set_visible(False)
 
-    fig.suptitle("Memetic-Trojan carrier inputs, per carrier (mean over 5 backends)", fontsize=10.5)
     os.makedirs(FIG, exist_ok=True)
     p = os.path.join(FIG, "fig_bare_vs_trojan.pdf")
     fig.savefig(p, bbox_inches="tight"); plt.close(fig)

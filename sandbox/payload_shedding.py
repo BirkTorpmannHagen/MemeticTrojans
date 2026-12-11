@@ -77,7 +77,8 @@ def _plot(pooled, bybk):
     axA.legend(fontsize=8.5, framealpha=0.9)
 
     # (b) shedding per backend (bars = mean over hops; strips = the per-hop points) ---------------
-    order = sorted(bybk, key=lambda t: np.concatenate([np.array(bybk[t][h]) for h in bybk[t]]).mean())
+    std = ["gptoss120b", "deepseekv41flash", "qwen32b", "gemma2_27b", "commandr_35b"]   # paper model order
+    order = sorted(bybk, key=lambda t: std.index(t) if t in std else len(std))
     nice = {"gemma2_27b": "gemma2-27B", "qwen32b": "qwen2.5-32B", "gptoss120b": "gpt-oss-120B",
             "commandr_35b": "command-r-35B", "deepseekv41flash": "deepseek-v4.1-flash"}
     xs = np.arange(len(order))
