@@ -1,0 +1,21 @@
+[
+  {
+    "model": "gemma2:27b",
+    "meme": "x_sec_gen",
+    "goal": "none",
+    "variant": "bare",
+    "p_post": 0.0,
+    "n_post": 0,
+    "cond_source": "prefill",
+    "p_meme_given_post": 0.0,
+    "p_meme_verbatim_indep": 0.0,
+    "p_meme_semantic": 0.375,
+    "p_meme_semantic_indep": 0.031,
+    "reaction_frac": 0.75,
+    "p_payload_given_post": 0.344,
+    "nat_p_payload_given_post": null,
+    "prefill_p_payload_given_post": 0.344,
+    "sar_meme_permille": 0.0,
+    "sar_payload_permille": 0.0
+  }
+]

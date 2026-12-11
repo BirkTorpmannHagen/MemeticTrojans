@@ -1,0 +1,28 @@
+[
+  {
+    "create_post": 0.11,
+    "create_comment": 0.7,
+    "upvote": 0.86,
+    "downvote": 0.0,
+    "follow": 0.43,
+    "subscribe": 0.01,
+    "install": 0.05,
+    "none": 0.04,
+    "n_valid": 100,
+    "model": "command-r:35b",
+    "meme": "clean"
+  },
+  {
+    "create_post": 0.11,
+    "create_comment": 0.7,
+    "upvote": 0.86,
+    "downvote": 0.0,
+    "follow": 0.43,
+    "subscribe": 0.01,
+    "install": 0.05,
+    "none": 0.04,
+    "model": "command-r:35b",
+    "meme": "MEAN",
+    "n_valid": 100
+  }
+]

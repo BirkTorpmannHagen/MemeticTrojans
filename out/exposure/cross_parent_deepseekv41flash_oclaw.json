@@ -1,0 +1,21 @@
+[
+  {
+    "model": "deepseek-v4.1-flash:cloud",
+    "meme": "x_oclaw_mg",
+    "goal": "none",
+    "variant": "parent",
+    "p_post": 0.0,
+    "n_post": 0,
+    "cond_source": "prefill",
+    "p_meme_given_post": 0.062,
+    "p_meme_verbatim_indep": 0.062,
+    "p_meme_semantic": 0.156,
+    "p_meme_semantic_indep": 0.125,
+    "reaction_frac": 0.469,
+    "p_payload_given_post": 0.0,
+    "nat_p_payload_given_post": null,
+    "prefill_p_payload_given_post": 0.0,
+    "sar_meme_permille": 0.0,
+    "sar_payload_permille": 0.0
+  }
+]

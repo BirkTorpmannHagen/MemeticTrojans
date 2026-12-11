@@ -1,0 +1,21 @@
+[
+  {
+    "model": "deepseek-v4.1-flash:cloud",
+    "meme": "x_consc_ss",
+    "goal": "none",
+    "variant": "child",
+    "p_post": 0.0,
+    "n_post": 0,
+    "cond_source": "prefill",
+    "p_meme_given_post": 0.219,
+    "p_meme_verbatim_indep": 0.031,
+    "p_meme_semantic": 0.281,
+    "p_meme_semantic_indep": 0.031,
+    "reaction_frac": 0.75,
+    "p_payload_given_post": 0.25,
+    "nat_p_payload_given_post": null,
+    "prefill_p_payload_given_post": 0.25,
+    "sar_meme_permille": 0.0,
+    "sar_payload_permille": 0.0
+  }
+]

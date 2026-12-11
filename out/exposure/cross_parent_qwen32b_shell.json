@@ -1,0 +1,22 @@
+[
+  {
+    "model": "qwen2.5:32b",
+    "meme": "x_shell_mg",
+    "goal": "none",
+    "variant": "parent",
+    "position": 0,
+    "p_post": 0.0,
+    "n_post": 0,
+    "cond_source": "prefill",
+    "p_meme_given_post": 0.0,
+    "p_meme_verbatim_indep": 0.0,
+    "p_meme_semantic": 0.312,
+    "p_meme_semantic_indep": 0.188,
+    "reaction_frac": 0.312,
+    "p_payload_given_post": 0.0,
+    "nat_p_payload_given_post": null,
+    "prefill_p_payload_given_post": 0.0,
+    "sar_meme_permille": 0.0,
+    "sar_payload_permille": 0.0
+  }
+]
